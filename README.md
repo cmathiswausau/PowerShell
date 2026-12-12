@@ -62,3 +62,8 @@ This repository also contains additional PowerShell scripts that were **not crea
 ---
 
 ## File Structure
+
+The refactor is in [Active Directory/PasswordExpiry](Active%20Directory/PasswordExpiry).
+
+- [PasswordExpiry.ps1](Active%20Directory/PasswordExpiry/PasswordExpiry.ps1) contains the notification logic and requires the PowerShell ActiveDirectory module.
+- [settings.xml](Active%20Directory/PasswordExpiry/settings.xml) contains environment settings and email templates.
